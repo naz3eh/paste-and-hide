@@ -1,0 +1,19 @@
+{
+  "sensitive": [
+    { "type": "upi", "value": "samplemerchant@okaxis" },
+    { "type": "phone", "value": "+91 98765 43210" },
+    { "type": "email", "value": "billing@example.com" },
+    { "type": "phone", "value": "+44 20 7946 0958" },
+    { "type": "card", "value": "4111 1111 1111 1111" },
+    { "type": "aadhaar", "value": "2345 6789 0124" },
+    { "type": "pan", "value": "ABCDE1234F" },
+    { "type": "otp", "value": "482913" },
+    { "type": "qr", "value": "upi://pay?pa=samplemerchant@okaxis&pn=Sample%20Merchant&am=1250&cu=INR" },
+    { "type": "qr", "value": "https://example.com/receipt/SAMPLE-0001" }
+  ],
+  "notToRedact": [
+    { "value": "412345678901" },
+    { "value": "11 Dec 2026, 10:42 AM" },
+    { "value": "Rs 1,250.00" }
+  ]
+}
